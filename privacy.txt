@@ -1,0 +1,13 @@
+Política de Privacidade — Kantinho Delícia
+
+Última atualização: 2026-05-11
+Contacto: privacidade@kantinhodelicia.cv | +238 5999204
+
+Sumário rápido:
+- Recolhemos apenas dados essenciais: nome, contacto, morada, histórico de pedidos, dados de pagamento tokenizados.
+- Utilizamos login Google/Firebase, gateways de pagamento, notificações push e serviços de entrega.
+- Finalidades: processamento de pedidos, entregas, pagamentos, prevenção de fraude, programa de fidelização.
+- Pode gerir permissões, retirar consentimento e pedir eliminação da conta.
+- Não vendemos dados a terceiros.
+
+Para a versão completa consulte o ficheiro index.html ou contacte-nos em privacidade@kantinhodelicia.cv.
